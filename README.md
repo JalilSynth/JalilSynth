@@ -10,6 +10,7 @@ I'm a physicist and AI engineer in Mexico City, working where quantum computing 
 |---|---|---|
 | [proofgap-mlkem](https://github.com/JalilSynth/proofgap-mlkem) | Do the proofs of a "verified" post-quantum library catch real mistakes? | I planted the same 18 bugs in three ML-KEM libraries. Their proofs rejected 18, 1 and 0, because each one promises something different. |
 | [rekey](https://github.com/JalilSynth/rekey-pqc-migration) | What would a quantum computer break in your code, and what do you change first? | The scanner reaches F1 0.94 on the held-out half of a public benchmark. The compatibility gate stopped all 24 faulty migrations I prepared. |
+| [quantum-phase-classifier](https://github.com/JalilSynth/quantum-phase-classifier) | Can a small quantum model recognize the phase of a quantum magnet better than a simple classical rule? | No. With one measurement per state it reached 0.723 accuracy, against 0.866 for logistic regression. All on local simulators. |
 | [quantum-canary](https://github.com/JalilSynth/quantum-canary) | Which bitcoins would be exposed, and would anyone notice an attack? | Early version on synthetic data, so no claims about the real network yet. |
 | [qml-bench](https://github.com/JalilSynth/qml-bench) | Do quantum models beat classical ones on the same data and splits? | Not here. The best hybrid model reached 0.950 accuracy and the best classical one 0.961, on simulators. |
 
