@@ -1,4 +1,4 @@
-# Jalil Muñoz Robles
+<a href="https://mrjalil.com"><img src="assets/banner.jpg" width="100%" alt="Jalil Muñoz Robles, physicist and AI engineer: quantum machine learning and post-quantum security. An open vault door with a quantum chip at its center."></a>
 
 I'm a physicist and AI engineer in Mexico City, working where quantum computing meets AI. I measure quantum models against classical baselines, build tools for the move to post-quantum cryptography, and publish the code, the results and their limits.
 
